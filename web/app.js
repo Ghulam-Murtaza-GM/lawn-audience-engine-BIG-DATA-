@@ -18,7 +18,7 @@ document.addEventListener("mousemove", e => {
 
 // ---- tiny SVG helpers
 function hbars(rows, { w = 560, label = r => r.label, value = r => r.value, max, fmt = v => v.toFixed(2), color = () => C.blue, ci, ref } = {}) {
-  const lw = 150, rh = 30, m = max || Math.max(...rows.map(r => (ci ? ci(r)[1] : 0) || value(r))) * 1.08, h = rows.length * rh + 26;
+  const lw = Math.max(150, 12 + 7.2 * Math.max(...rows.map(r => String(label(r)).length))), rh = 30, m = max || Math.max(...rows.map(r => (ci ? ci(r)[1] : 0) || value(r))) * 1.08, h = rows.length * rh + 26;
   const x = v => lw + (w - lw - 70) * v / m;
   let s = `<svg viewBox="0 0 ${w} ${h}" role="img">`;
   for (let i = 0; i <= 4; i++) { const v = m * i / 4; s += `<line class="grid" x1="${x(v)}" x2="${x(v)}" y1="0" y2="${h - 20}"/><text x="${x(v)}" y="${h - 6}" text-anchor="middle">${fmt(v)}</text>`; }

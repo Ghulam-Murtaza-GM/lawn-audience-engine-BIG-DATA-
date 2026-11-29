@@ -33,10 +33,13 @@ def main():
             errors = []
             pg.on("pageerror", lambda e: errors.append(str(e)))
             for tab, name in TABS:
-                pg.goto(f"http://127.0.0.1:{port}/#{tab}")
+                if not pg.url.startswith("http"):
+                    pg.goto(f"http://127.0.0.1:{port}/")
+                    pg.wait_for_selector("main .card", timeout=60000)
+                pg.click(f'#tabs button[data-tab="{tab}"]')
                 pg.wait_for_selector("main .card", timeout=60000)
-                pg.wait_for_timeout(400)
-                pg.screenshot(path=str(OUT / f"{name}.png"), full_page=(tab in ("wants", "needs")))
+                pg.wait_for_timeout(1200)
+                pg.screenshot(path=str(OUT / f"{name}.png"), full_page=(tab in ("wants", "needs", "recs")))
             b.close()
         assert not errors, errors
         print("wrote", sorted(p.name for p in OUT.glob("*.png")))
