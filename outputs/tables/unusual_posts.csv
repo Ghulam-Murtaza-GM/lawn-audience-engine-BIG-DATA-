@@ -1,0 +1,123 @@
+post_id,brand,platform,campaign,content_type,likes,comments,index,max_z,reasons
+P0712,Brand B,Facebook,Summer Lawn,Sale announcement,12387,3044,2.79,8.2,"3,044 comments for 12,387 likes (unusually many comments per like)"
+P0512,Brand C,Facebook,Summer Lawn,Reel,6577,281,1.45,7.8,55% of sampled comments are about delivery (usual: 5%)
+P0043,Brand B,Facebook,Summer Lawn,Styling video,10845,487,1.97,7.5,55% of sampled comments are about delivery (usual: 5%)
+P1714,Brand C,Facebook,Everyday,Product photo,1987,593,0.64,7.4,"593 comments for 1,987 likes (unusually many comments per like)"
+P1356,Brand A,TikTok,Eid Collection,Product photo,13627,91,0.24,6.8,65% of sampled comments are about delivery (usual: 10%)
+P0571,Brand A,Facebook,Everyday,Styling video,9643,251,0.75,6.5,60% of sampled comments are about availability (usual: 10%)
+P1786,Brand C,Facebook,12.12 Sale,Eid campaign,5808,1557,2.06,6.4,"1,557 comments for 5,808 likes (unusually many comments per like)"
+P1876,Brand C,TikTok,Eid Collection,Reel,271353,4596,38.58,6.4,engagement is 38.6× that of comparable Reels on TikTok
+P2306,Brand A,TikTok,Eid Collection,Reel,106514,13844,2.99,6.4,"13,844 comments for 106,514 likes (unusually many comments per like)"
+P2830,Brand B,Facebook,Everyday,Eid campaign,23021,6079,5.97,6.4,"engagement is 6.0× that of comparable Eid campaigns on Facebook | 6,079 comments for 23,021 likes (unusually many comments per like)"
+P1687,Brand B,Instagram,11.11 Sale,Product photo,35949,460,1.08,6.3,60% of sampled comments are about delivery (usual: 10%)
+P2331,Brand B,Facebook,Eid Collection,Reel,5479,234,0.9,6.3,55% of sampled comments are about price (usual: 10%)
+P1167,Brand C,Instagram,12.12 Sale,Styling video,25180,518,0.99,6.2,55% of sampled comments are about price (usual: 10%)
+P1430,Brand A,Instagram,Eid Collection,Eid campaign,98255,15231,2.3,6.2,"15,231 comments for 98,255 likes (unusually many comments per like)"
+P1568,Brand A,Instagram,11.11 Sale,Influencer post,100772,21680,2.42,6.1,"21,680 comments for 100,772 likes (unusually many comments per like)"
+P2048,Brand B,Facebook,Summer Lawn,Eid campaign,11453,2608,2.61,6.0,"2,608 comments for 11,453 likes (unusually many comments per like)"
+P1145,Brand A,TikTok,Eid Collection,Sale announcement,42853,929,0.85,5.9,60% of sampled comments are about delivery (usual: 12%)
+P2790,Brand A,TikTok,Everyday,Sale announcement,55086,1010,1.07,5.9,70% of sampled comments are about price (usual: 20%)
+P1357,Brand B,Facebook,Summer Lawn,Styling video,3433,86,0.4,5.8,55% of sampled comments are about price (usual: 10%)
+P1570,Brand B,TikTok,12.12 Sale,Eid campaign,526332,5582,17.65,5.8,engagement is 17.6× that of comparable Eid campaigns on TikTok
+P2589,Brand A,TikTok,Everyday,Product photo,13959,1519,0.32,5.8,"1,519 comments for 13,959 likes (unusually many comments per like)"
+P2232,Brand B,Facebook,12.12 Sale,Reel,20884,3805,3.47,5.7,"3,805 comments for 20,884 likes (unusually many comments per like)"
+P0771,Brand A,Facebook,Summer Lawn,Product photo,3696,122,0.27,5.5,55% of sampled comments are about availability (usual: 10%)
+P1895,Brand A,TikTok,Eid Collection,Product photo,50638,4795,1.06,5.4,"4,795 comments for 50,638 likes (unusually many comments per like)"
+P2507,Brand D,Instagram,Summer Lawn,Influencer post,13043,208,1.07,5.4,40% of sampled comments are about delivery (usual: 5%)
+P2628,Brand A,Facebook,12.12 Sale,Eid campaign,17424,3271,1.8,5.4,"3,271 comments for 17,424 likes (unusually many comments per like)"
+P2375,Brand A,TikTok,Everyday,Influencer post,1238751,11267,29.26,5.3,engagement is 29.3× that of comparable Influencer posts on TikTok
+P0504,Brand B,TikTok,Everyday,Sale announcement,422751,6772,15.89,5.2,engagement is 15.9× that of comparable Sale announcements on TikTok
+P1603,Brand B,Facebook,12.12 Sale,Influencer post,9820,1776,2.46,5.2,"1,776 comments for 9,820 likes (unusually many comments per like)"
+P1078,Brand B,TikTok,Everyday,Eid campaign,347408,2530,12.89,5.1,engagement is 12.9× that of comparable Eid campaigns on TikTok
+P2000,Brand B,TikTok,12.12 Sale,Eid campaign,53876,524,2.05,5.1,75% of sampled comments are about delivery (usual: 25%)
+P2636,Brand A,TikTok,Eid Collection,Product photo,29053,2348,0.68,5.0,"2,348 comments for 29,053 likes (unusually many comments per like)"
+P0236,Brand C,Instagram,Summer Lawn,Reel,37164,737,2.5,4.9,50% of sampled comments are about price (usual: 10%)
+P1624,Brand A,Facebook,Eid Collection,Reel,200370,4385,15.6,4.9,engagement is 15.6× that of comparable Reels on Facebook
+P1958,Brand A,Instagram,Eid Collection,Product photo,39226,1369,0.7,4.9,55% of sampled comments are about availability (usual: 15%)
+P2277,Brand B,TikTok,Everyday,Product photo,18803,1499,0.74,4.9,"1,499 comments for 18,803 likes (unusually many comments per like)"
+P0066,Brand B,Instagram,Eid Collection,Sale announcement,35382,410,1.26,4.8,45% of sampled comments are about availability (usual: 10%)
+P1616,Brand A,Instagram,Summer Lawn,Sale announcement,547084,13430,7.58,4.8,engagement is 7.6× that of comparable Sale announcements on Instagram
+P2632,Brand B,Instagram,Eid Collection,Influencer post,825494,21976,27.76,4.8,engagement is 27.8× that of comparable Influencer posts on Instagram
+P0607,Brand C,Instagram,Eid Collection,Sale announcement,13486,548,1.07,4.6,50% of sampled comments are about delivery (usual: 12%)
+P1447,Brand D,Instagram,11.11 Sale,Influencer post,28912,298,2.45,4.6,45% of sampled comments are about delivery (usual: 10%)
+P1257,Brand C,Instagram,12.12 Sale,Product photo,12319,191,0.58,4.5,50% of sampled comments are about price (usual: 15%)
+P1772,Brand C,Instagram,Summer Lawn,Reel,13480,379,0.92,4.5,35% of sampled comments are about delivery (usual: 5%)
+P0434,Brand C,Instagram,Summer Lawn,Eid campaign,38688,829,1.66,4.4,50% of sampled comments are about availability (usual: 15%)
+P0853,Brand C,Instagram,Summer Lawn,Styling video,29072,457,1.26,4.4,45% of sampled comments are about price (usual: 10%)
+P1965,Brand C,Instagram,Eid Collection,Reel,256545,4716,12.51,4.4,engagement is 12.5× that of comparable Reels on Instagram
+P1394,Brand A,TikTok,Eid Collection,Styling video,770175,9776,14.15,4.3,engagement is 14.1× that of comparable Styling videos on TikTok
+P1711,Brand C,Facebook,11.11 Sale,Product photo,6048,178,1.17,4.3,45% of sampled comments are about delivery (usual: 10%)
+P2353,Brand A,TikTok,Everyday,Sale announcement,48892,675,1.05,4.3,40% of sampled comments are about availability (usual: 10%)
+P0125,Brand A,Instagram,12.12 Sale,Reel,111554,2487,1.84,4.2,40% of sampled comments are about availability (usual: 10%)
+P0142,Brand B,Instagram,12.12 Sale,Reel,55382,983,1.63,4.2,40% of sampled comments are about availability (usual: 10%)
+P0401,Brand A,Instagram,Eid Collection,Reel,37930,1170,0.7,4.2,45% of sampled comments are about availability (usual: 15%)
+P0998,Brand A,TikTok,Everyday,Product photo,39279,447,0.79,4.2,45% of sampled comments are about availability (usual: 15%)
+P2497,Brand B,Facebook,Everyday,Reel,8672,422,1.1,4.2,30% of sampled comments are about delivery (usual: 5%)
+P2789,Brand D,Facebook,11.11 Sale,Product photo,4309,104,1.75,4.2,45% of sampled comments are about discount (usual: 15%)
+P2831,Brand A,TikTok,Everyday,Reel,34757,591,0.7,4.2,30% of sampled comments are about delivery (usual: 5%)
+P0187,Brand A,Facebook,11.11 Sale,Styling video,5937,48,0.4,4.1,far fewer comments per like than comparable posts
+P1036,Brand B,Instagram,12.12 Sale,Influencer post,48204,351,1.49,4.1,40% of sampled comments are about price (usual: 10%)
+P2371,Brand A,Instagram,Everyday,Product photo,42937,1240,0.85,4.1,35% of sampled comments are about discount (usual: 10%)
+P2857,Brand B,TikTok,Everyday,Sale announcement,21745,1185,0.96,4.1,"1,185 comments for 21,745 likes (unusually many comments per like)"
+P2234,Brand D,Instagram,11.11 Sale,Influencer post,6117,97,0.89,4.0,35% of sampled comments are about availability (usual: 10%)
+P2416,Brand A,TikTok,11.11 Sale,Sale announcement,64743,675,1.21,3.9,40% of sampled comments are about delivery (usual: 10%)
+P0323,Brand A,Facebook,Everyday,Sale announcement,13136,1013,1.11,3.8,"1,013 comments for 13,136 likes (unusually many comments per like)"
+P1163,Brand C,Facebook,Summer Lawn,Influencer post,3569,86,0.87,3.8,30% of sampled comments are about discount (usual: 5%)
+P1244,Brand A,TikTok,Summer Lawn,Sale announcement,14251,139,0.25,3.8,35% of sampled comments are about availability (usual: 10%)
+P2240,Brand B,TikTok,Everyday,Product photo,16652,133,0.54,3.8,30% of sampled comments are about delivery (usual: 5%)
+P2574,Brand C,Facebook,12.12 Sale,Product photo,1182,37,0.31,3.8,40% of sampled comments are about discount (usual: 10%)
+P2795,Brand C,Facebook,Eid Collection,Influencer post,66925,1767,18.71,3.8,engagement is 18.7× that of comparable Influencer posts on Facebook | 30% of sampled comments are about discount (usual: 5%)
+P1231,Brand A,Facebook,Eid Collection,Product photo,7181,177,0.61,3.7,45% of sampled comments are about availability (usual: 15%)
+P1536,Brand B,Instagram,Summer Lawn,Eid campaign,80628,1730,1.97,3.7,40% of sampled comments are about price (usual: 10%)
+P2207,Brand B,Instagram,Eid Collection,Product photo,20651,264,0.59,3.7,45% of sampled comments are about availability (usual: 15%)
+P0203,Brand B,Facebook,Summer Lawn,Influencer post,119293,1543,16.39,3.6,engagement is 16.4× that of comparable Influencer posts on Facebook
+P0474,Brand A,Instagram,Everyday,Influencer post,969218,18173,14.11,3.6,engagement is 14.1× that of comparable Influencer posts on Instagram
+P0827,Brand B,Instagram,12.12 Sale,Reel,160902,2263,4.1,3.6,40% of sampled comments are about delivery (usual: 12%)
+P0984,Brand A,Instagram,Eid Collection,Styling video,79351,1207,1.3,3.6,35% of sampled comments are about price (usual: 10%)
+P2183,Brand C,Instagram,Eid Collection,Influencer post,52262,807,2.68,3.6,40% of sampled comments are about delivery (usual: 15%)
+P0063,Brand B,Instagram,Summer Lawn,Reel,20704,324,0.76,3.5,30% of sampled comments are about discount (usual: 5%)
+P0690,Brand B,Instagram,Everyday,Product photo,9302,154,0.26,3.5,40% of sampled comments are about availability (usual: 15%)
+P0742,Brand A,Instagram,Summer Lawn,Product photo,21352,241,0.32,3.4,30% of sampled comments are about discount (usual: 10%)
+P0897,Brand A,Instagram,Eid Collection,Eid campaign,139669,2952,2.17,3.4,40% of sampled comments are about availability (usual: 10%)
+P2693,Brand C,TikTok,Everyday,Reel,21203,481,1.23,3.4,40% of sampled comments are about price (usual: 12%)
+P1601,Brand D,TikTok,11.11 Sale,Eid campaign,6110,47,1.5,3.3,30% of sampled comments are about price (usual: 10%)
+P2675,Brand B,TikTok,Everyday,Reel,66137,766,3.67,3.3,25% of sampled comments are about delivery (usual: 5%)
+P2713,Brand A,Facebook,Everyday,Sale announcement,52323,3096,4.24,3.3,engagement is 4.2× that of comparable Sale announcements on Facebook
+P0753,Brand A,TikTok,Summer Lawn,Styling video,86715,1684,1.76,3.2,25% of sampled comments are about discount (usual: 5%)
+P2815,Brand A,TikTok,Summer Lawn,Eid campaign,31867,641,0.71,3.2,40% of sampled comments are about availability (usual: 15%)
+P0365,Brand B,Instagram,11.11 Sale,Sale announcement,32914,651,1.33,3.1,30% of sampled comments are about availability (usual: 10%)
+P0795,Brand A,TikTok,Everyday,Influencer post,113545,718,1.81,3.1,25% of sampled comments are about discount (usual: 5%)
+P1120,Brand C,TikTok,Summer Lawn,Influencer post,9041,77,0.53,3.1,35% of sampled comments are about price (usual: 10%)
+P2478,Brand A,TikTok,12.12 Sale,Product photo,35344,313,0.81,3.1,35% of sampled comments are about availability (usual: 10%)
+P0138,Brand B,Instagram,Eid Collection,Reel,24456,489,0.74,3.0,25% of sampled comments are about discount (usual: 5%)
+P0766,Brand A,Facebook,Eid Collection,Influencer post,7404,347,0.69,3.0,combination of features unlike comparable posts (isolation forest)
+P0935,Brand C,TikTok,12.12 Sale,Influencer post,36115,508,3.12,3.0,35% of sampled comments are about discount (usual: 10%)
+P1527,Brand A,Facebook,12.12 Sale,Sale announcement,4770,290,0.37,3.0,combination of features unlike comparable posts (isolation forest)
+P1745,Brand B,Instagram,11.11 Sale,Sale announcement,8872,184,0.25,3.0,engagement is 0.2× that of comparable Sale announcements on Instagram
+P1967,Brand B,Instagram,Eid Collection,Influencer post,73941,2335,2.21,3.0,combination of features unlike comparable posts (isolation forest)
+P1732,Brand A,Facebook,Everyday,Product photo,4824,226,0.41,2.9,combination of features unlike comparable posts (isolation forest)
+P2443,Brand A,Facebook,Everyday,Product photo,9443,221,0.66,2.9,combination of features unlike comparable posts (isolation forest)
+P0369,Brand A,Instagram,11.11 Sale,Influencer post,82653,1080,1.81,2.8,combination of features unlike comparable posts (isolation forest)
+P0650,Brand A,Facebook,Summer Lawn,Product photo,2352,68,0.17,2.8,combination of features unlike comparable posts (isolation forest)
+P0990,Brand C,Facebook,Summer Lawn,Reel,7508,524,1.83,2.8,combination of features unlike comparable posts (isolation forest)
+P1196,Brand A,TikTok,12.12 Sale,Eid campaign,69868,465,1.28,2.8,combination of features unlike comparable posts (isolation forest)
+P2365,Brand B,Facebook,Eid Collection,Influencer post,4392,45,0.55,2.8,combination of features unlike comparable posts (isolation forest)
+P2937,Brand A,Instagram,12.12 Sale,Reel,91384,2390,2.08,2.8,combination of features unlike comparable posts (isolation forest)
+P0108,Brand A,TikTok,Summer Lawn,Reel,216965,2371,4.05,2.7,combination of features unlike comparable posts (isolation forest)
+P0605,Brand D,Facebook,Everyday,Styling video,5115,100,1.89,2.7,combination of features unlike comparable posts (isolation forest)
+P1100,Brand A,Facebook,Everyday,Reel,65934,1650,4.65,2.7,combination of features unlike comparable posts (isolation forest)
+P1417,Brand B,TikTok,Summer Lawn,Reel,9708,95,0.41,2.7,combination of features unlike comparable posts (isolation forest)
+P1630,Brand A,Instagram,Eid Collection,Sale announcement,16112,254,0.33,2.7,combination of features unlike comparable posts (isolation forest)
+P1801,Brand B,Instagram,Everyday,Reel,9887,158,0.28,2.7,combination of features unlike comparable posts (isolation forest)
+P2088,Brand A,Instagram,Eid Collection,Reel,38484,727,0.82,2.7,combination of features unlike comparable posts (isolation forest)
+P0328,Brand B,Facebook,Everyday,Influencer post,2863,60,0.4,2.6,combination of features unlike comparable posts (isolation forest)
+P0948,Brand C,Instagram,Everyday,Styling video,16328,641,1.02,2.6,combination of features unlike comparable posts (isolation forest)
+P0966,Brand B,Instagram,Everyday,Influencer post,15170,589,0.43,2.6,combination of features unlike comparable posts (isolation forest)
+P1385,Brand D,Facebook,11.11 Sale,Reel,1403,17,0.53,2.6,combination of features unlike comparable posts (isolation forest)
+P1613,Brand C,TikTok,12.12 Sale,Styling video,23268,248,1.19,2.6,combination of features unlike comparable posts (isolation forest)
+P0580,Brand A,Instagram,Everyday,Eid campaign,67848,1298,1.08,2.5,combination of features unlike comparable posts (isolation forest)
+P1867,Brand D,Instagram,Everyday,Reel,2699,48,0.34,2.5,combination of features unlike comparable posts (isolation forest)
+P2080,Brand A,Facebook,11.11 Sale,Eid campaign,21595,772,1.8,2.5,combination of features unlike comparable posts (isolation forest)
+P2083,Brand B,Instagram,Everyday,Reel,15985,296,0.46,2.5,combination of features unlike comparable posts (isolation forest)
+P2089,Brand B,Facebook,12.12 Sale,Product photo,3094,40,0.42,2.5,combination of features unlike comparable posts (isolation forest)
+P2684,Brand B,TikTok,12.12 Sale,Sale announcement,7369,62,0.25,2.5,combination of features unlike comparable posts (isolation forest)
